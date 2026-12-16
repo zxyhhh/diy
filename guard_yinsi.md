@@ -1,6 +1,6 @@
 # File Guard Privacy Policy
 
-Last updated on December 15, 2026
+Last updated on December 16, 2026
 
 This policy explains how we handle your files and personal information when you use File Guard and how you can manage that information.
 
@@ -22,13 +22,17 @@ Private files stay on your device, along with the information needed to verify y
 
 If you allow notifications, the app can display a shortcut toolbar and scan reminders. You can turn notifications off at any time in your device settings.
 
-## 3. Subscriptions and payments
+## 3. Subscriptions, payments, and ads
 
 When you open or return to File Guard, the app may check your membership status online, even if you have never purchased a subscription. Google Play processes payments. A third-party subscription provider helps us verify purchases, restore subscriptions, and manage access to premium features.
 
 To provide these services, we and these providers may process an app user ID, device and app version information, your IP address, country or region, purchase history, subscription plan, renewal status, and expiration date. We do not receive your full payment card number or payment password.
 
 You can manage or cancel your subscription in Google Play. Uninstalling the app does not cancel your subscription. For details about how Google Play handles information, see the [Google Privacy Policy](https://policies.google.com/privacy?hl=en).
+
+**Ads and privacy choices**　The free version uses Google AdMob to show ads. You can choose to watch a rewarded ad to unlock one eligible batch operation. File Guard does not request or show ads while your Premium membership is active.
+
+Google may collect and share your IP address (which can indicate your approximate location), device or account identifiers (including the advertising ID), app and ad interactions, and diagnostic data to serve and measure ads, analyze performance, and prevent fraud. File Guard does not send your file contents, names, or paths to advertising services. We ask for your choices where applicable. If ad privacy options appear in Settings, you can change your choices there at any time. Learn [how Google uses information from its partners](https://policies.google.com/technologies/partner-sites?hl=en).
 
 ## 4. Feedback and support
 
