@@ -34,7 +34,7 @@ When you share a file or open it in another app, the recipient can read the cont
 
 ## Protection and retention
 
-We use encrypted connections to transfer data. Rewards and offer expiry are stored on your device. Clearing app data removes these local records. We keep records only as long as necessary to provide services, verify purchases, resolve disputes and meet legal obligations, then delete or anonymize them. Service providers may process data outside your region and retain necessary records under their own privacy policies.
+We use encrypted connections to transfer data. Reward balances and their expiration times are stored on your device. Clearing app data removes these local records. We keep records only as long as necessary to provide services, verify purchases, resolve disputes and meet legal obligations, then delete or anonymize them. Service providers may process data outside your region and retain necessary records under their own privacy policies.
 
 ## Support emails
 
