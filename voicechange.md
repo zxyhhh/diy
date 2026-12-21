@@ -27,7 +27,13 @@ Voice lock checks the words you say. It does not create a voiceprint. Anyone who
 
 When you share or export a file, the app sends the selected audio to the app you choose or saves a copy in the location you select. Recipients handle their copies according to their own privacy practices.
 
-## 5. Retention and deletion
+## 5. Ads and subscriptions
+
+The free version shows ads. Advertising services may process device and advertising identifiers, IP addresses and approximate location inferred from them, ad interactions and diagnostics to show and measure ads and prevent invalid traffic. Where available, use Ad privacy options in Settings to change your choices.
+
+To verify and restore membership, the app and purchase services process an anonymous app user ID, products purchased, transaction records and subscription dates. The store handles payment. We do not receive full card details. We do not send your recordings, passphrases or clips to advertising or subscription services. Your daily save count is kept on this device.
+
+## 6. Retention and deletion
 
 Saved files stay on your device until you delete them. You can choose what to remove.
 
@@ -37,7 +43,7 @@ Saved files stay on your device until you delete them. You can choose what to re
 
 Clearing app data or uninstalling the app deletes your files and settings from the app on this device. None of these actions removes copies you have exported or shared. Delete those copies where you saved them or ask the recipient to remove them.
 
-## 6. Feedback and contact
+## 7. Feedback and contact
 
 If you send us feedback by email, we receive your email address, message and any attachments you choose to include. The app does not automatically attach recordings or passphrases. We keep your emails only as long as needed to address your question, respond and follow up.
 
