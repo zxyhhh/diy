@@ -24,6 +24,10 @@ Your device stores your language preference, designs, text and related images. O
 
 LogoNook does not maintain a cloud library of your designs. Our providers may temporarily retain submitted content and results. They may also process network addresses, request times and error records to protect the service and investigate problems. Retention depends on the purpose and applicable legal requirements. Deleting local history does not erase these records.
 
+## Reporting generated content
+
+Tap the flag on a design and choose a reason to report it. The report sends only the reason and design type. We record these with the submission time to identify inappropriate content and improve our filters. Reports do not include your image, prompt or contact details.
+
 ## Membership, payments and restoring purchases
 
 The app store handles payments. To verify and restore access, the store and our subscription provider process an anonymous in-app identifier, purchase history, receipts, subscription status, device and app versions, network address and country or region. LogoNook cannot read your full payment card number. Transaction records are retained as needed for verification, refunds, fraud prevention and legal obligations.
@@ -73,6 +77,10 @@ LogoNook 无需注册，作品历史保存在本机。使用 AI 生成或编辑�
 ## 在线处理和保留
 
 LogoNook 不提供云端作品库。在线处理过程中，服务商可能暂时保留提交的内容和生成结果。为保障服务安全、排查故障，服务商也可能处理网络地址、请求时间和错误记录，保留期限取决于处理目的和适用的法律要求。删除本机历史不会同时清除这些记录。
+
+## 举报生成的内容
+
+在作品页点旗帜图标并选择原因即可举报。举报只发送你选择的原因和创作类型。我们记录这两项和提交时间，用于发现不当内容并改进过滤措施。举报不会附带作品、提示词或联系方式。
 
 ## 会员、付款与恢复购买
 
